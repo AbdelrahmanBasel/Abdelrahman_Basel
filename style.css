@@ -1,0 +1,664 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: rgba(187, 151, 104, 0.541);
+  overflow-x: hidden;
+}
+
+
+header{
+  display: flex;
+  z-index: 999;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 30px 25px;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+.navigation a {
+  text-align: center;
+  text-decoration: none;
+  justify-content: center;
+  color: black;
+}
+
+.navigation a:hover{
+  color:rgb(255, 255, 255);
+  font-size: 20px;
+  transition: 0.5s;
+}
+
+.About{
+  padding: 0px 40px 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.main {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main h2{
+  padding: 50px;
+  font-weight: 400;
+  font-size: 30px;
+  display: flex;
+}
+
+.main h3 {
+  padding: 40px 0px 0px 0px;
+  font-weight: 300;
+  font-size: 40px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.main h4 {
+  font-weight: 400;
+  padding-left: 0px;
+  color: rgb(170, 135, 48);
+  display: flex;
+}
+
+span{
+  color: rgb(170, 135, 48);
+  padding: 2px 4px 4px 5px;
+  font-weight: 200;
+}
+
+.main_2 img{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.social_icons{
+  padding-left: 10px;
+  padding-top: 20px;
+  font-size: 27px;
+  color: black;
+}
+
+.social_icons:hover{
+  color: white;
+  font-size: 35px;
+  transition: 0.5s;
+}
+
+.main pre{
+  padding-left: 0px;
+  padding-top: 20px;
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+.button{
+  padding: 20px 0px 5px 0px;
+  justify-content: center;
+  gap: 20px;
+  font-size: 25px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cb{
+  padding-right: 20px;
+  background-color: white;
+  padding: 5px;
+  border-radius: 10px;
+  font-size: 18px;
+  text-decoration: none;
+  color: rgb(170, 135, 48);
+}
+
+.cb:hover{
+  font-size: 20px;
+  transition: 0.5s;
+  color: black;
+}
+
+.vb{
+  background-color: white;
+  padding: 4px;
+  border-radius: 7px;
+  font-size: 18px;
+  text-decoration: none;
+  color: rgb(170, 135, 48);
+}
+
+.vb:hover {
+  font-size: 20px;
+  transition: 0.9s;
+  color: black;
+}
+
+.Projects{
+  background-color: #faf8f5;
+  padding: 30px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Projects h2,
+.Skills h2{
+  padding: 40px;
+  margin-bottom: 30px;
+  font-weight: 400;
+  font-size: 30px;
+}
+
+.pm{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 35px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.pm .project-item{
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(62, 39, 35, 0.08);
+  border: 1px solid rgba(62, 39, 35, 0.06);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.pm .project-item:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 18px 30px rgba(62, 39, 35, 0.18);
+}
+
+.pm .project-item .img-wrap{
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+}
+
+.pm img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  background-color: rgb(255, 255, 255);
+  border-radius: 0;
+  transition: transform 0.5s ease;
+}
+
+.pm .project-item:hover img{
+  transform: scale(1.08);
+}
+
+.pm h3{
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  padding: 18px 16px 20px;
+  text-align: center;
+  color: #3e2723;
+  border-top: 1px solid rgba(62, 39, 35, 0.06);
+}
+
+h3{
+  font-weight: 500;
+}
+
+.skill-card i{
+  font-size: 50px;
+  padding: 40px;
+}
+
+.skill-card i:hover{
+  color: white;
+  transition: 1s;
+  font-size: 70px;
+  cursor: pointer;
+}
+
+.Contact{
+  background-color: white;
+}
+
+  /* تنسيق قسم المهارات - جعلناه باللون البني الداكن الفخم */
+        .Skills {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #3e2723; /* بني داكن (Dark Brown) */
+            width: 100%;
+            max-width: 1200px;
+            margin: 40px auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(62, 39, 35, 0.15);
+        }
+
+        /* عنوان القسم باللون الأبيض */
+        .Skills h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            position: relative;
+            color: #ffffff; /* أبيض */
+            letter-spacing: 1px;
+        }
+
+        /* الخط السفلي تحت العنوان باللون الأبيض */
+        .Skills h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: #ffffff; 
+            border-radius: 2px;
+        }
+
+        /* حاوية الأيقونات مرنة ومتجاوبة */
+        .skill-card {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px; 
+            padding: 20px;
+        }
+
+        /* تنسيق الأيقونات الافتراضي - بلون بني فاتح مائل للأبيض */
+        .skill-card i {
+            font-size: 50px;
+            color: #d7ccc8; /* أبيض ماسترد ناعم / بني فاتح جداً */
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05); /* خلفية شفافة خفيفة */
+            border-radius: 12px;
+            width: 110px;
+            height: 110px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* تأثير مرور الماوس - تتحول الأيقونة للأبيض الكامل مع خلفية بنية فاتحة أو العكس */
+        .skill-card i:hover {
+            color: #3e2723; /* يتحول رمز الأيقونة للبني الداكن */
+            font-size: 60px; 
+            background: #ffffff; /* الخلفية تصبح بيضاء ناصعة */
+            transform: translateY(-10px); /* حركة صعود خفيفة */
+            box-shadow: 0 12px 24px rgba(255, 255, 255, 0.25);
+            border-color: #ffffff;
+        }
+/* قسم التواصل باللون الأبيض كما طلبت مع نصوص بنية متناسقة */
+.Contact {
+    background-color: #ffffff; /* أبيض ناصع */
+    color: #3e2723; /* بني داكن */
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #efebe9;
+}
+
+.Contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #5d4037; /* بني متوسط */
+}
+
+.Contact-subtitle {
+    font-size: 16px;
+    color: #8d6e63; /* بني فاتح */
+    margin-bottom: 30px;
+}
+
+.Contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.Contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #3e2723;
+}
+
+.Contact-item i {
+    font-size: 18px;
+    color: #5d4037;
+}
+
+.Contact-social {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.Contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #efebe9; /* بيج فاتح */
+    color: #5d4037;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.Contact-icon:hover {
+    background-color: #5d4037;
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* Footer */
+.site-footer{
+    background-color: #3e2723;
+    color: #d7ccc8;
+    padding: 45px 20px 25px;
+    text-align: center;
+}
+
+.footer-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.footer-name{
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer-links a{
+    color: #d7ccc8;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: #ffffff;
+}
+
+.footer-social{
+    display: flex;
+    gap: 16px;
+}
+
+.footer-social a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #d7ccc8;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover{
+    background-color: #ffffff;
+    color: #3e2723;
+    transform: translateY(-3px);
+}
+
+.footer-copy{
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 13px;
+    color: #a1887f;
+}
+
+/* =========================================
+   Responsive: Tablets / iPad (≤1024px)
+   ========================================= */
+@media (max-width: 1024px){
+  .Skills{
+    max-width: 92%;
+  }
+
+  .main h3{
+    font-size: 34px;
+  }
+}
+
+/* =========================================
+   Responsive: Small tablets (≤768px)
+   ========================================= */
+@media (max-width: 768px){
+  header{
+    padding: 20px 15px;
+  }
+
+  .navigation{
+    gap: 14px;
+  }
+
+  .navigation a{
+    font-size: 15px;
+  }
+
+  .About{
+    padding: 0px 20px 70px;
+  }
+
+  .main h2{
+    padding: 30px 0;
+    font-size: 26px;
+  }
+
+  .main h3{
+    padding-top: 25px;
+    font-size: 28px;
+  }
+
+  .main_2 img{
+    height: 150px;
+  }
+
+  .social_icons{
+    font-size: 22px;
+  }
+
+  .Projects{
+    padding: 25px 20px 20px;
+  }
+
+  .Projects h2,
+  .Skills h2{
+    padding: 25px;
+    margin-bottom: 15px;
+    font-size: 26px;
+  }
+
+  .pm{
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .skill-card i{
+    width: 90px;
+    height: 90px;
+    font-size: 40px;
+    padding: 15px;
+  }
+
+  .skill-card i:hover{
+    font-size: 50px;
+  }
+
+  .Contact{
+    padding: 40px 15px;
+  }
+
+  .Contact h2{
+    font-size: 26px;
+  }
+
+  .Contact-info{
+    gap: 18px;
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   Responsive: Mobile phones (≤480px)
+   ========================================= */
+@media (max-width: 480px){
+  header{
+    padding: 15px 10px;
+  }
+
+  .navigation{
+    gap: 10px;
+  }
+
+  .navigation a{
+    font-size: 13px;
+  }
+
+  .main h2{
+    font-size: 22px;
+    padding: 20px 0;
+  }
+
+  .main h3{
+    font-size: 22px;
+    padding-top: 15px;
+  }
+
+  .main h4{
+    font-size: 15px;
+  }
+
+  .main pre{
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .main_2 img{
+    height: 120px;
+  }
+
+  .button{
+    font-size: 18px;
+    gap: 12px;
+  }
+
+  .cb, .vb{
+    font-size: 15px;
+  }
+
+  .pm .project-item .img-wrap{
+    height: 140px;
+  }
+
+  .pm h3{
+    font-size: 16px;
+    padding: 14px 12px 16px;
+  }
+
+  .skill-card{
+    gap: 15px;
+  }
+
+  .skill-card i{
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+    padding: 10px;
+  }
+
+  .skill-card i:hover{
+    font-size: 36px;
+    transform: translateY(-5px);
+  }
+
+  .Contact-item{
+    font-size: 14px;
+  }
+
+  .Contact-icon{
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .site-footer{
+    padding: 35px 15px 20px;
+  }
+
+  .footer-links{
+    gap: 15px;
+  }
+
+  .footer-links a{
+    font-size: 13px;
+  }
+
+  .footer-social a{
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+  }
+}
